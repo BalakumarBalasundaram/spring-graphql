@@ -1,0 +1,6 @@
+# Minimal GraphQL schema to satisfy generateJava
+# Add your types and fields here as needed by the application
+
+type Query {
+  hello: String
+}
